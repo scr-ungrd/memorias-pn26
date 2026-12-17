@@ -1,0 +1,28 @@
+---
+title: "Acerca de"
+---
+
+## Un libro de memorias
+
+Este libro digital reúne las memorias de la primera Plataforma Nacional para la Gestión del Riesgo de Desastres (PN26), realizada en Bogotá, D.C., del 20 al 22 de mayo de 2026. Recoge, sesión por sesión, lo que se presentó y se discutió: plenarias, sesiones temáticas, paralelas y especiales, laboratorios de aprendizaje, diálogos de alto nivel, escenarios en vivo y pósteres. Cada sesión incluye su nota conceptual, las diapositivas y el video, y el libro se completa con la agenda, las cifras de la plataforma, el directorio de actores y la galería fotográfica.
+
+## Por qué un libro digital en Quarto
+
+El libro está construido con [Quarto](https://quarto.org), una plataforma abierta de publicación científica y técnica. Quarto permite organizar de forma dinámica todo tipo de información en un mismo lugar: videos, diapositivas, pósteres, tablas, cifras y fotografías, con navegación por secciones, buscador y enlaces entre sesiones.
+
+Los libros de memorias tradicionales se publicaban en PDF: un documento estático, pesado de descargar y en el que no caben los videos ni los materiales de las sesiones. En este formato, en cambio, cada sesión se consulta con sus propios materiales, el contenido se puede actualizar y corregir sin reeditar todo el documento, y se lee bien en computador y en celular.
+
+## Dónde se aloja
+
+El libro se aloja en el perfil de GitHub de la Subdirección para el Conocimiento del Riesgo de la UNGRD, [github.com/scr-ungrd](https://github.com/scr-ungrd), junto con otras publicaciones digitales de la Subdirección: libros, fichas departamentales de escenarios de riesgo y cuadernos reproducibles. Todas se pueden consultar desde el [HUB SCR](https://scr-ungrd.github.io/hub/). El código fuente de este libro está en [github.com/scr-ungrd/memorias-pn26](https://github.com/scr-ungrd/memorias-pn26).
+
+## Licencias de uso
+
+- **Contenido:** © Unidad Nacional para la Gestión del Riesgo de Desastres, 2026. Excepto si se señala otra cosa, el contenido se distribuye bajo la licencia [Creative Commons Atribución-NoComercial-SinDerivadas 2.5 Colombia (CC BY-NC-ND 2.5 CO)](https://creativecommons.org/licenses/by-nc-nd/2.5/co/). Se puede copiar y compartir citando la fuente, sin fines comerciales y sin modificar el material. Distribución gratuita, versión digital.
+- **Código fuente:** los archivos con los que se construye el libro se publican bajo la [licencia MIT](https://github.com/scr-ungrd/memorias-pn26/blob/main/LICENSE).
+- **Materiales de las sesiones:** las diapositivas, videos y pósteres pertenecen a sus autores y a las entidades que los presentaron, y se incluyen con fines de divulgación.
+- **Cita sugerida:** Unidad Nacional para la Gestión del Riesgo de Desastres. (2026). *Memorias de la Primera Plataforma Nacional para la Gestión del Riesgo de Desastres*. Bogotá, D.C. <https://doi.org/10.5281/zenodo.21360641>
+
+## Elaboró
+
+Mauricio Romero Torres · ORCID: [0000-0003-3282-0372](https://orcid.org/0000-0003-3282-0372) · GitHub: mromerot · Contrato de prestación de servicios n.º 9677-PPAL001-1552-2025

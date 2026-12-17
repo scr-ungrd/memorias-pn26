@@ -1,0 +1,9 @@
+<script>
+// Primera visita: el sidebar aparece contraído (modo lectura de Quarto).
+// Después se respeta lo que elija la persona con el botón de la barra superior.
+try {
+  if (window.localStorage.getItem("quarto-reader-mode") === null) {
+    window.localStorage.setItem("quarto-reader-mode", "true");
+  }
+} catch (e) {}
+</script>

@@ -7,6 +7,7 @@ book:
   title: "Memorias PN26"
   date: "7/06/2026"
   favicon: images/favicon.ico
+  reader-mode: true   # botón en la barra para mostrar u ocultar el sidebar
   # Barra superior institucional (mismo modelo que los demás sitios SCR)
   navbar:
     logo: images/logo-ungrd-blanco.svg
@@ -264,10 +265,13 @@ book:
     - cifras.qmd
     - instituciones.qmd
     - galeria-fotografica.qmd
+    - acerca-del-libro.qmd
 
 format:
   html:
     number-sections: false
+    include-in-header:
+      - _sidebar-contraido.html  # primera visita: sidebar contraído
     include-after-body:
       - _collapse-sidebar.html
       - _pn26-lang-toggle.html

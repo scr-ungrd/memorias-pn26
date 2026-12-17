@@ -240,3 +240,22 @@ div.keywords .block-title {
   height: 30px;
   background: url("images/logo-pn26-icono.png") center / contain no-repeat;
 }
+
+/* Sidebar contraído (modo lectura): sin columna morada vacía y con el
+   botón desplegable en el morado PN26 */
+body:has(#quarto-sidebarnav-toggle) nav#quarto-sidebar {
+  background-color: transparent !important;
+}
+#quarto-sidebarnav-toggle .quarto-sidebar-toggle-title {
+  background-color: #81337e;
+  color: #fff;
+  border-color: #81337e;
+}
+#quarto-sidebarnav-toggle .quarto-sidebar-toggle-icon { color: #fff; }
+#quarto-sidebarnav-toggle .quarto-sidebar-toggle-contents {
+  background-color: #81337e;
+}
+// Botón de la barra que muestra u oculta el sidebar: blanco sobre el morado
+.quarto-reader-toggle.reader.quarto-navigation-tool .quarto-reader-toggle-btn {
+  background-color: #fff;
+}
