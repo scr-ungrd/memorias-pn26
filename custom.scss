@@ -214,3 +214,29 @@ div.keywords .block-title {
   letter-spacing: 0.06em;
   margin-bottom: 0.4rem;
 }
+
+/* Barra superior institucional */
+.navbar { border-bottom: 3px solid #ffd100; }
+.navbar-brand img { height: 38px; width: auto; }
+.navbar-title { font-weight: 600; }
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: #ffd100 !important; }
+/* Solo en este libro: «Web principal PN26» centrado en la barra */
+@media (min-width: 992px) {
+  .navbar .navbar-nav.me-auto {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+/* Logo de la Plataforma delante de «Web principal PN26» */
+.navbar a.nav-link[href*="gestiondelriesgo.gov.co/PN26"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.navbar a.nav-link[href*="gestiondelriesgo.gov.co/PN26"]::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  background: url("images/logo-pn26-icono.png") center / contain no-repeat;
+}

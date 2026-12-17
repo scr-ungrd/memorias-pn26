@@ -7,6 +7,26 @@ book:
   title: "Memorias PN26"
   date: "7/06/2026"
   favicon: images/favicon.ico
+  # Barra superior institucional (mismo modelo que los demás sitios SCR)
+  navbar:
+    logo: images/logo-ungrd-blanco.svg
+    logo-alt: "UNGRD - Unidad Nacional para la Gestión del Riesgo de Desastres"
+    title: "Memorias PN26"
+    background: "#81337e"
+    foreground: "#ffffff"
+    pinned: true
+    left:
+      - text: "Web principal PN26"
+        href: "https://portal.gestiondelriesgo.gov.co/PN26"
+        aria-label: "Página web principal de la Plataforma Nacional PN26"
+        target: _blank
+        rel: noopener noreferrer
+    right:
+      - icon: diagram-3-fill
+        href: "https://scr-ungrd.github.io/hub/"
+        aria-label: "HUB SCR — portal de proyectos"
+        target: _blank
+        rel: noopener noreferrer
   sidebar:
     logo: images/logo-pn26-icono.png
     collapsed: true
